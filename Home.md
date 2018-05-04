@@ -45,5 +45,8 @@ https://cloud.google.com/dataflow/?hl=es-419
 
 https://beam.apache.org/
 
+(5) Kafka Stream
+
+https://kafka.apache.org/11/documentation/streams/
 
 
