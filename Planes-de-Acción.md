@@ -5,7 +5,5 @@ Objetivos de la semana:
 Id.1 >> Impacto salida en comunicaciones.(Responsable: Gabi) 
 Id.2 >> Evaluar cifrado mecanismo de conexión.(Responsable: Gabi)
 Id.3 >>> Acción--Seguridad >> Actividad de Tratamiento// documentarla y entregarla. (Responsable:Miguel)
+Id.4 >> Por pragmatismo, aplicar el conector específico(ii) para GCP/Dataflow/Beam desarrollado por Google para kafka.(Responsable:Asier)
 
-#3 Bigkacenti // Framework para el desarrollo de consumidores/productores.(Responsable:Asier)
-
-Se prevé que el 18/5 esté disponible este framework(i).
