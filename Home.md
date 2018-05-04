@@ -20,7 +20,9 @@ Desarrollar un consumidor de los tickects para su explotación en la infraestruc
 El consumidor citado más abajo lo incluye. Es clave el uso de esta técnica para un explotación eficiente y económica de Bigquery. 
 
 Leer (Lectura obligada para los/las analistas de datos):
+
 https://medium.com/myheritage-engineering/kafka-to-bigquery-load-a-guide-for-streaming-billions-of-daily-events-cbbf31f4b737
+
 https://medium.com/google-cloud/bigquery-partitioning-with-beam-streams-97ec232a1fcc
 
 
