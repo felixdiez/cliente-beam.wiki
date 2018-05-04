@@ -15,7 +15,7 @@ Id.3 >>> Acción--Seguridad >> Actividad de Tratamiento// documentarla y entrega
 Se prevé que el 18/5 esté disponible este framework(i).
 
 Se acuerda:
-* Por pragmatismo, aplicar el conector específico(ii) para GCP/Dataflow/Beam desarrollado por Google para kafka.
+* Id.4 >> Por pragmatismo, aplicar el conector específico(ii) para GCP/Dataflow/Beam desarrollado por Google para kafka.
 * Tan pronto como este disponible (i) con el modelo de conexión (ii) realizar la transición correspondiente.
 
  
