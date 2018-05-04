@@ -6,7 +6,8 @@ Desarrollar un consumidor de los tickects para su explotación en la infraestruc
 
 ## Requisitos
 
-(a) El consumidor se desarrollará en Java por requisitos de la SDK de GCP y el "aplanamiento de tecnología" que propugna Sycaton.
+(a) El consumidor se desarrollará en Java por requisitos de la SDK de GCP y el "aplanamiento de tecnología" que propugna Versia Desarrollo Software.
+
 
 (b) Se requiere la información en "raw" y lo más completa posible. Los escenarios de negocio que se están analizando se amplían continuamente por lo que toda la información en bienvenida.
 
